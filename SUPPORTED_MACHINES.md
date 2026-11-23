@@ -29,19 +29,19 @@ onwards** is listed separately below as not expected rather than as missing.
 
 | Status                           | Machines | Share |
 | -------------------------------- | -------: | ----: |
-| Fully working                    |      571 | 68.3% |
+| Fully working                    |      571 | 68.1% |
 | Partially working                |       34 |  4.1% |
 | Emulated but not working         |        1 |  0.1% |
-| Not emulated                     |       97 | 11.6% |
+| Not emulated                     |       99 | 11.8% |
 | Not emulated — released recently |      133 | 15.9% |
-| **Total**                        |  **836** |       |
+| **Total**                        |  **838** |       |
 
 ### By decade
 
 | Decade | Total | Fully working | Partial | Not working | Not emulated |
 | ------ | ----: | ------------: | ------: | ----------: | -----------: |
 | 1970s  |   170 |           108 |       8 |           0 |           54 |
-| 1980s  |   328 |           279 |      23 |           1 |           25 |
+| 1980s  |   330 |           279 |      23 |           1 |           27 |
 | 1990s  |   148 |           142 |       3 |           0 |            3 |
 | 2000s  |    25 |            24 |       0 |           0 |            1 |
 | 2010s  |    73 |            18 |       0 |           0 |           55 |
@@ -678,7 +678,7 @@ does not boot or does not play.
 | ------- | ---: | ------------ | ------------ | ---------------- | --------- | ------------ |
 | 4X4     | 1983 | Atari        | Alphanumeric | `fourx4`         |           | does not run |
 
-## Not emulated (97)
+## Not emulated (99)
 
 No driver. These machines are old enough to be in scope, so they are the candidates for
 future work.
@@ -739,6 +739,7 @@ future work.
 | Jolly Joker                                 | 1979 | Mondialmatic              | Alphanumeric |
 | Super Tris                                  | 1979 | C.E.A.                    | Alphanumeric |
 | The Best Jump                               | 1979 | Mondialmatic              | Alphanumeric |
+| Aliens & Women                              | 1980 | BEM                       | Alphanumeric |
 | Asteroid Killer                             | 1980 | Universal                 | CGA          |
 | Bronco / Mustang                            | 1980 | Fliperbol                 | Alphanumeric |
 | Circus                                      | 1980 | Brunswick                 | Alphanumeric |
@@ -748,6 +749,7 @@ future work.
 | Invader Ball                                | 1980 | Red Baron Amusements      | CGA          |
 | Monza                                       | 1980 | Atari                     | Alphanumeric |
 | The Hunter                                  | 1980 | Bell Coin Matic           | Alphanumeric |
+| Urania                                      | 1980 | BEM                       | Alphanumeric |
 | White Shark                                 | 1980 | Bell Coin Matic           | Alphanumeric |
 | Neutron Star                                | 1981 | Atari                     | Alphanumeric |
 | Diana                                       | 1982 | Rowamet                   | Alphanumeric |
@@ -1150,8 +1152,8 @@ scripts/gen_supported_machines.py
 
 The script reads a cached copy of OPDB and re-downloads only with `--refresh`; `--check`
 fails if this file is out of date. Machine data comes from the OPDB snapshot of
-**2026-11-16**; driver data from `src/wpc` at the commit this file was generated from, on
-**2026-11-16**.
+**2026-11-23**; driver data from `src/wpc` at the commit this file was generated from, on
+**2026-11-23**.
 
 A machine is one OPDB *group*, so a title and its remakes are one row, dated and credited
 to the original. Its status is that of the *worst* of its ROM sets, so "fully working"

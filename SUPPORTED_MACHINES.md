@@ -33,8 +33,8 @@ onwards** is listed separately below as not expected rather than as missing.
 | Partially working                |       34 |  4.1% |
 | Emulated but not working         |        1 |  0.1% |
 | Not emulated                     |       99 | 11.8% |
-| Not emulated — released recently |      133 | 15.9% |
-| **Total**                        |  **838** |       |
+| Not emulated — released recently |      134 | 16.0% |
+| **Total**                        |  **839** |       |
 
 ### By decade
 
@@ -45,7 +45,7 @@ onwards** is listed separately below as not expected rather than as missing.
 | 1990s  |   148 |           142 |       3 |           0 |            3 |
 | 2000s  |    25 |            24 |       0 |           0 |            1 |
 | 2010s  |    73 |            18 |       0 |           0 |           55 |
-| 2020s  |    92 |             0 |       0 |           0 |           92 |
+| 2020s  |    93 |             0 |       0 |           0 |           93 |
 
 ## Fully working (571)
 
@@ -785,7 +785,7 @@ future work.
 | Wrath of Olympus                            | 2015 | Riot Pinball              | DMD          |
 | WrestleMania                                | 2015 | Stern                     | DMD          |
 
-## Not emulated — released recently (133)
+## Not emulated — released recently (134)
 
 No driver, and not expected to get one soon: see the note on end-of-life machines above.
 
@@ -916,6 +916,7 @@ No driver, and not expected to get one soon: see the note on end-of-life machine
 | Ender's Game                                      | 2026 | Multimorphic             | LCD          |
 | Fallout                                           | 2026 | Stern                    | LCD          |
 | Lost in Space                                     | 2026 | Vector Pinball           | Alphanumeric |
+| Monster League Hockey                             | 2026 | Killdozer Studios        | LCD          |
 | Ned Kelly                                         | 2026 | Vector Pinball           | Alphanumeric |
 | Pokémon                                           | 2026 | Stern                    | LCD          |
 | Sonic the Hedgehog                                | 2026 | Jersey Jack Pinball      | LCD          |
@@ -1152,8 +1153,8 @@ scripts/gen_supported_machines.py
 
 The script reads a cached copy of OPDB and re-downloads only with `--refresh`; `--check`
 fails if this file is out of date. Machine data comes from the OPDB snapshot of
-**2026-11-30**; driver data from `src/wpc` at the commit this file was generated from, on
-**2026-11-30**.
+**2026-12-07**; driver data from `src/wpc` at the commit this file was generated from, on
+**2026-12-07**.
 
 A machine is one OPDB *group*, so a title and its remakes are one row, dated and credited
 to the original. Its status is that of the *worst* of its ROM sets, so "fully working"
